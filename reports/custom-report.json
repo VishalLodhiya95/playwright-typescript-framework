@@ -1,0 +1,13 @@
+{
+  "generatedAt": "2026-07-24T10:06:44.348Z",
+  "environment": "Default",
+  "duration": 0.055,
+  "summary": {
+    "total": 0,
+    "passed": 0,
+    "failed": 0,
+    "skipped": 0,
+    "passRate": "0"
+  },
+  "results": []
+}

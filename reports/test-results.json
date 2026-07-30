@@ -1,0 +1,180 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\vishal.lodhiya\\Documents\\Hoffman Cabinetes Project\\Backed up project\\24 09 2025\\hoffman-cabinets-playwright\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/specs/example.spec.ts",
+      "--headed"
+    ],
+    "configFile": "C:\\Users\\vishal.lodhiya\\Documents\\Hoffman Cabinetes Project\\Backed up project\\24 09 2025\\hoffman-cabinets-playwright\\playwright.config.ts",
+    "rootDir": "C:/Users/vishal.lodhiya/Documents/Hoffman Cabinetes Project/Backed up project/24 09 2025/hoffman-cabinets-playwright/tests/specs",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": "C:\\Users\\vishal.lodhiya\\Documents\\Hoffman Cabinetes Project\\Backed up project\\24 09 2025\\hoffman-cabinets-playwright\\src\\fixtures\\global.setup.ts",
+    "globalTeardown": "C:\\Users\\vishal.lodhiya\\Documents\\Hoffman Cabinetes Project\\Backed up project\\24 09 2025\\hoffman-cabinets-playwright\\src\\fixtures\\global.teardown.ts",
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {},
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/vishal.lodhiya/Documents/Hoffman Cabinetes Project/Backed up project/24 09 2025/hoffman-cabinets-playwright/reports/test-artifacts",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {},
+        "id": "chrome",
+        "name": "chrome",
+        "testDir": "C:/Users/vishal.lodhiya/Documents/Hoffman Cabinetes Project/Backed up project/24 09 2025/hoffman-cabinets-playwright/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/vishal.lodhiya/Documents/Hoffman Cabinetes Project/Backed up project/24 09 2025/hoffman-cabinets-playwright/reports/test-artifacts",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {},
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/vishal.lodhiya/Documents/Hoffman Cabinetes Project/Backed up project/24 09 2025/hoffman-cabinets-playwright/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/vishal.lodhiya/Documents/Hoffman Cabinetes Project/Backed up project/24 09 2025/hoffman-cabinets-playwright/reports/test-artifacts",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {},
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/vishal.lodhiya/Documents/Hoffman Cabinetes Project/Backed up project/24 09 2025/hoffman-cabinets-playwright/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/vishal.lodhiya/Documents/Hoffman Cabinetes Project/Backed up project/24 09 2025/hoffman-cabinets-playwright/reports/test-artifacts",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {},
+        "id": "edge",
+        "name": "edge",
+        "testDir": "C:/Users/vishal.lodhiya/Documents/Hoffman Cabinetes Project/Backed up project/24 09 2025/hoffman-cabinets-playwright/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/vishal.lodhiya/Documents/Hoffman Cabinetes Project/Backed up project/24 09 2025/hoffman-cabinets-playwright/reports/test-artifacts",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {},
+        "id": "headless",
+        "name": "headless",
+        "testDir": "C:/Users/vishal.lodhiya/Documents/Hoffman Cabinetes Project/Backed up project/24 09 2025/hoffman-cabinets-playwright/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/vishal.lodhiya/Documents/Hoffman Cabinetes Project/Backed up project/24 09 2025/hoffman-cabinets-playwright/reports/test-artifacts",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {},
+        "id": "mobile-chrome",
+        "name": "mobile-chrome",
+        "testDir": "C:/Users/vishal.lodhiya/Documents/Hoffman Cabinetes Project/Backed up project/24 09 2025/hoffman-cabinets-playwright/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/vishal.lodhiya/Documents/Hoffman Cabinetes Project/Backed up project/24 09 2025/hoffman-cabinets-playwright/reports/test-artifacts",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {},
+        "id": "mobile-safari",
+        "name": "mobile-safari",
+        "testDir": "C:/Users/vishal.lodhiya/Documents/Hoffman Cabinetes Project/Backed up project/24 09 2025/hoffman-cabinets-playwright/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "reports/html",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/test-results.json"
+        }
+      ],
+      [
+        "C:\\Users\\vishal.lodhiya\\Documents\\Hoffman Cabinetes Project\\Backed up project\\24 09 2025\\hoffman-cabinets-playwright\\src\\reporters\\custom.reporter.ts",
+        null
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.61.1",
+    "workers": 4,
+    "webServer": null
+  },
+  "suites": [],
+  "errors": [
+    {
+      "message": "Error: Database connection failed at test startup: Error: ❌ Database initialization failed: ConnectionError: Failed to connect to :1433 - Could not connect (sequence)",
+      "stack": "Error: Database connection failed at test startup: Error: ❌ Database initialization failed: ConnectionError: Failed to connect to :1433 - Could not connect (sequence)\n    at globalSetup (C:\\Users\\vishal.lodhiya\\Documents\\Hoffman Cabinetes Project\\Backed up project\\24 09 2025\\hoffman-cabinets-playwright\\src\\fixtures\\global.setup.ts:38:11)",
+      "location": {
+        "file": "C:\\Users\\vishal.lodhiya\\Documents\\Hoffman Cabinetes Project\\Backed up project\\24 09 2025\\hoffman-cabinets-playwright\\src\\fixtures\\global.setup.ts",
+        "column": 11,
+        "line": 38
+      },
+      "snippet": "\u001b[90m   at \u001b[39m..\\..\\src\\fixtures\\global.setup.ts:38\n\n\u001b[0m \u001b[90m 36 |\u001b[39m   } \u001b[36mcatch\u001b[39m (error) {\n \u001b[90m 37 |\u001b[39m     console\u001b[33m.\u001b[39merror(\u001b[32m'❌ Database initialization failed:'\u001b[39m\u001b[33m,\u001b[39m error)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 38 |\u001b[39m     \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m`Database connection failed at test startup: ${error}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 39 |\u001b[39m   } \u001b[36mfinally\u001b[39m {\n \u001b[90m 40 |\u001b[39m     \u001b[36mawait\u001b[39m testData\u001b[33m.\u001b[39mclose()\u001b[33m;\u001b[39m\n \u001b[90m 41 |\u001b[39m   }\u001b[0m"
+    }
+  ],
+  "stats": {
+    "startTime": "2026-07-24T10:06:38.366Z",
+    "duration": 5926.3279999999995,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
